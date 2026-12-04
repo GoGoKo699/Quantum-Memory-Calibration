@@ -51,6 +51,8 @@ Q_{\mathrm{cal}}(b)=\min\{b,1\}.
 
 Here $`b`$ is the asymptotic number of calibration bits per carrier, measured either by a hard transcript alphabet or by conditional mutual information under the uniform sign prior. The storage guarantee remains uniform over profiles. The converse gives a nonzero error floor above the frontier; exact decoherence-free codes attain it asymptotically. The theorem also covers two known positive coupling values. [Statement, information accounting, and constructions](science/calibration_rate.md).
 
+**Adding collective X noise preserves the leading rate and raises the exact six-spin cost.** For two fixed positive coupling values and positive storage time, spin multiplicity codes attain the same $`\min\{b,1\}`$ rate under collective X/Z noise. A common recovery preserves one exact qubit when two balanced six-spin profiles differ by one cross-class swap. Across all six-spin profiles with couplings $`1,\sqrt2`$, the minimum is eight calibration messages for X/Z and three for Z-only. [Common recovery, rate proof, and exact finite certificate](science/binary_collective_memory.md).
+
 **Supplied-profile comparison.** For known bounded couplings, spectral occupancy gives
 
 ```math
@@ -73,6 +75,7 @@ The scientific consequence is a distinction between a small number of noise fiel
 | What precision does long passive storage require for continuous couplings? | [Sharp calibration cost](science/continuous_calibration.md) |
 | Can the endpoints at the sharp hard budget be compiled efficiently? | [Compiled calibration](science/compiled_calibration.md) |
 | Why does one calibration bit per carrier buy one asymptotic logical qubit per carrier? | [Two-value calibration frontier](science/calibration_rate.md) |
+| What changes when both X and Z fields drive the binary profile? | [Binary collective X/Z memory](science/binary_collective_memory.md) |
 | How does supplied or finite-precision calibration restore long storage? | [Memory with supplied couplings](science/calibrated_memory.md) |
 | Which ideas are inherited, and how do nearby results differ? | [Related work](references/related_work.md) and [primary-source record](references/source_evidence.md) |
 | What can be reproduced computationally? | [Verification guide](verification/README.md) |

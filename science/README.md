@@ -9,6 +9,7 @@ The question is whether a common noise field provides an accessible quantum memo
 | [Sharp continuous calibration](continuous_calibration.md) | Determines the leading hard and mutual-information budgets at diverging subexponential hold times, with an arbitrary-code converse and a matching construction. |
 | [Compiled calibration](compiled_calibration.md) | Implements the sharp hard budget with clean reversible spectral bands and an explicit outer decoder. The ideal endpoints scale polynomially with register size at polynomial hold times. |
 | [Two-value calibration frontier](calibration_rate.md) | Establishes the hard-alphabet and mutual-information converses, the exact asymptotic rate, finite exact-code examples, and general comparison lemmas. |
+| [Binary collective X/Z memory](binary_collective_memory.md) | Preserves the two-value reliable-rate frontier with both fields, constructs a shared decoder for a six-spin swap, and determines the exact six-spin hard calibration budget. |
 | [Memory with supplied couplings](calibrated_memory.md) | Proves the inherited spectral-occupancy baseline and a direct finite-precision calibration bound. |
 | [Interpretation and boundaries](interpretation.md) | Connects the results, quantifies the rare-event qualification, explains the correlated-noise example, and exhibits the change caused by during-storage control. |
 
@@ -23,6 +24,8 @@ The [continuous calibration converse](continuous_calibration.md#converse) takes 
 The [compiled construction](compiled_calibration.md) combines the fixed-weight spectral compiler with an explicit concatenated binary and Reed–Solomon phase decoder. It uses the same calibration leading coefficient and first-moment bound. Only a parity syndrome is measured at terminal recovery.
 
 For two coupling values, the scalar is governed by a cosine attenuation. A hard transcript budget permits a union bound over codes. A conditional information budget instead permits a relative-entropy comparison with a decorrelated reference experiment. Intervals of unfavorable Gaussian phases have positive probability, giving an error floor above the calibration frontier. Revealing selected coupling classes and encoding into their exact eigenspaces attains the frontier.
+
+With two noncommuting fields, condition on the two class rotations. Their relative trace supplies the Schur attenuation after averaging binary profiles. Spin multiplicities replace fixed-weight sectors in the matching code. The exact six-spin result also uses the mixed Knill–Laflamme products of the error spaces for profiles that share one message.
 
 The generic information comparison is proved once in [the calibration appendix](calibration_rate.md#appendix-b-a-calibration-comparison-lemma) and used in the continuous-profile analysis. The supplied-spectrum argument is logically independent of those converses: it establishes what becomes possible when the endpoint code may depend on the profile.
 

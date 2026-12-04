@@ -28,6 +28,7 @@ The final milestones compare the exact two-value frontier with the sharp continu
 | Which systems, records, operations and information are counted | [Model](../science/model.md) |
 | How long positive-rate storage works at a fixed error tolerance | [Continuous coupling uncertainty](../science/lifetime.md) |
 | How retained calibration information determines reliable rate for two coupling values | [Two-value calibration frontier](../science/calibration_rate.md) |
+| How a shared six-spin decoder works with two noncommuting fields | [Two rotation classes and common recovery](watrous_bridge.md#two-rotation-classes-and-common-recovery) |
 | How the hard bit budget and conditional information scale for continuous coupling uncertainty | [Continuous calibration frontier](../science/continuous_calibration.md) |
 | What supplied or finite-precision coupling data makes possible | [Memory with supplied couplings](../science/calibrated_memory.md) |
 | Why the limit order, correlations and passive restriction matter | [Interpretation and boundaries](../science/interpretation.md) |
