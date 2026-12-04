@@ -35,10 +35,10 @@ The controlled directions are proportional to $`(g_- X,g_+ X)`$ and $`(g_- Z,g_+
 **Converse.** Fix $`(U,V)=(U_-,U_+)`$. Under uniform independent assignments the physical channel becomes
 
 ```math
-\left(\frac{\operatorname{Ad}_U+\operatorname{Ad}_V}{2}\right)^{\otimes n}.
+\left(\frac{\mathrm{Ad}_U+\mathrm{Ad}_V}{2}\right)^{\otimes n}.
 ```
 
-In an eigenbasis of $`U^\dagger V`$, its one-site factor is a unitary output rotation of a dephasing channel of off-diagonal magnitude $`\lambda=|\operatorname{tr}(U^\dagger V)|/2`$. The rotated complete-dephasing channel is entanglement breaking. By the positive Schur multiplier comparison, the conditional $`n`$-site average is CP-dominated by $`(1+\lambda)^n`$ times that entanglement-breaking channel. The fidelity on a maximally entangled $`D`$-dimensional input under an entanglement-breaking comparison is at most $`1/D`$, including classical encoder records.
+In an eigenbasis of $`U^\dagger V`$, its one-site factor is a unitary output rotation of a dephasing channel of off-diagonal magnitude $`\lambda=|\mathrm{tr}(U^\dagger V)|/2`$. The rotated complete-dephasing channel is entanglement breaking. By the positive Schur multiplier comparison, the conditional $`n`$-site average is CP-dominated by $`(1+\lambda)^n`$ times that entanglement-breaking channel. The fidelity on a maximally entangled $`D`$-dimensional input under an entanglement-breaking comparison is at most $`1/D`$, including classical encoder records.
 
 Write $`k=\log_2 D`$, and let $`f(U,V)`$ be actual Bell fidelity averaged over the profiles, key and transcript at those rotations. For each fixed key and code, drop the calibration weights $`P(c\mid s,K)\le1`$ in the sum of nonnegative fidelities. The comparison gives $`f\le\min\{1,M(1+\lambda)^n/D\}`$. For an information budget, the decorrelated law $`P_K P_S P_{C\mid K}`$ gives comparator fidelity $`q\le\min\{1,(1+\lambda)^n/D\}`$. Relative entropy data processing to the Bell test gives $`J\ge d_2(f\Vert q)\ge f[k-n\log_2(1+\lambda)]-h_2(f)`$ whenever the bracket is positive.
 
