@@ -4,7 +4,7 @@ The analytic claims are proved in [science/](../science/README.md). The programs
 
 ## Run
 
-Use Python 3.10 or later and the pinned NumPy dependency. From the repository root:
+Use Python 3.11 or later with the pinned NumPy and SymPy dependencies. From the repository root:
 
 ```bash
 python -m pip install -r verification/requirements.txt
@@ -12,6 +12,8 @@ python verification/check_calibration.py --output verification/calibration_resul
 python verification/check_continuous_calibration.py --output verification/continuous_calibration_results.json
 python verification/check_phase_code.py --output verification/phase_code_results.json
 python verification/check_compiled_calibration.py
+python verification/verify_binary_collective_memory.py
+python verification/verify_six_spin_calibration.py
 ```
 
 The programs are deterministic and use no Monte Carlo sampling. The first three checks accept `--output` to write a compact JSON report. The compiled-calibration check uses the Python standard library and prints its results. A failed check raises an exception and returns a nonzero exit status. The committed reports were generated with NumPy 2.3.5.
@@ -49,6 +51,12 @@ Exact rational arithmetic verifies the calibration width on 54 profiles. The sam
 [check_compiled_calibration.py](check_compiled_calibration.py) compares fixed-weight signed-energy counts and rank/unrank with direct enumeration on 2,013 small profiles. It checks 4,096 calibration-cell corners in exact rational arithmetic. Exhaustive Reed–Solomon checks cover every received word over $`\mathbb F_4`$ at length three and $`\mathbb F_8`$ at length five, including syndrome invariance across messages. A short binary code concatenated with the length-three Reed–Solomon code corrects all 2,304 message/error pairs with up to three flipped bits.
 
 The common-Gaussian check computes the two-block twirl from its action on matrix elements and compares it with the Pauli error mixture. The joint error probability is approximately $`0.00203341`$, compared with $`0.00070377`$ for the product of its marginals. This example tests the correlation mechanism in the [compiled calibration](../science/compiled_calibration.md) proof.
+
+## Binary collective memory checks
+
+[verify_binary_collective_memory.py](verify_binary_collective_memory.py) computes the exact four-spin dimensions, the six-spin shared error Gram matrices, and the common low-spin support with Gaussian rational arithmetic. It also counts the joint Z benchmark eigenspaces.
+
+[verify_six_spin_calibration.py](verify_six_spin_calibration.py) checks the explicit common encoder and reduces the hard-budget lower bound to null-space calculations for two balanced-triad orbits, nine orbits of four minority pairs, and fifteen mixed families. Modular pivots propose generators for each row basis. Rational equality verifies the rank-one constraints in every case. The same check verifies the eight-message covering construction. [Mathematical reduction and finite budget](../science/binary_collective_memory.md#full-six-spin-promise-eight-messages-for-one-exact-qubit).
 
 ## Hosted mathematics
 

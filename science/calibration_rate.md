@@ -6,6 +6,8 @@ For couplings drawn from two known values, the answer is exact at the level of a
 
 The rate statement concerns one growing, passively stored register. Its noise parameter $`t\delta^2`$ is fixed and positive, or uniformly bounded below along the sequence of registers. The separate [lifetime theorem](lifetime.md) treats fixed error and interval uncertainty in the couplings.
 
+The [binary collective X/Z extension](binary_collective_memory.md) uses this Z-only channel as the benchmark at the same positive storage time. It matches the leading rate for fixed positive coupling values and gives an exact finite comparison of the calibration budgets.
+
 ## 1. Model and calibration costs
 
 The general operational definitions are in [the model](model.md). Here the unknown profile has the form

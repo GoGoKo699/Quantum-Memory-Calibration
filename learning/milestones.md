@@ -202,6 +202,8 @@ M12–M21 build the profile-averaging, advice, and encoding ingredients. M22–M
 
 **Understanding target.** For $`g_0=0`$, conjugate the revealed negative-sign sites by $`X`$ to turn the selected generator into a uniform collective $`Z`$ sum, then choose an exact constant-magnetization code. Count its dimension and the logarithmic encoding overhead. For two positive coupling values, use separate fixed-magnetization sectors in the two known classes rather than applying the signed-model $`X`$ homogenization.
 
+Compare the same two positive classes with X/Z noise. Count protected multiplicity factors after the class rotation twirl and recover the four-spin dimensions four and one for Z-only and X/Z. [Four-spin comparison](../science/binary_collective_memory.md#four-spins-and-the-finite-size-dimension-penalty) · [Watrous, Chapter 7][W7].
+
 **Dependencies and story role.** Requires [M03], [M11], and [M12]. Provides the exact constructive ingredient that will attain the calibration frontier.
 
 **Conceptual connection.** Calibration selects a degenerate eigenspace of the device generator without identifying the fluctuating phase in any storage run.
@@ -213,6 +215,8 @@ M12–M21 build the profile-averaging, advice, and encoding ingredients. M22–M
 **Central question.** Can one calibration bit protect one logical qubit without revealing two individual coupling signs?
 
 **Understanding target.** Follow the parity-selected two-qubit code and its tensor-product extension. Explain the exact bounds $`D\le M`$ and $`\log_2D\le I(S:C\mid K)`$, and their saturation with $`D=M=2^B`$ for integer $`B\ge0`$, $`g_0=0`$, and $`n\ge2B`$. Distinguish the continuity/full-Gaussian-support argument for perfect fidelity from the later positive-probability error-floor argument.
+
+For two balanced six-spin profiles related by a cross-class swap, form the mixed-profile Knill–Laflamme products and check why one message suffices for one qubit. Then distinguish the shared-profile promise from the eight-message optimum for all binary assignments. [Two rotation classes and common recovery](watrous_bridge.md#two-rotation-classes-and-common-recovery).
 
 **Dependencies and story role.** Requires [M12], [M14], [M15], and [M16]. Gives a finite matching example of compressed calibration before the asymptotic theorem is assembled.
 
@@ -289,6 +293,8 @@ M12–M21 build the profile-averaging, advice, and encoding ingredients. M22–M
 **Dependencies and story role.** Requires [M14], [M15], [M16], and [M22], with the carrier bound from [M13]. This is the first global synthesis of the converse and construction branches.
 
 **Conceptual connection.** The information needed to select protected subspaces becomes an exact asymptotic storage resource.
+
+For X/Z noise, obtain the conditional attenuation from the relative class rotation. Apply the same Schur comparison at fixed rotations and explain why positive-time support gives a rate converse even though the exact finite alphabet cost changes. [Binary X/Z reliable rate](../science/binary_collective_memory.md#exact-rate-with-vanishing-error).
 
 **Sources.** Project: [the exact asymptotic rate theorem](../science/calibration_rate.md#5-exact-asymptotic-calibration-rate). Watrous: [§3.3.2][W3], [§5.2.3][W5], and [§6.1.1][W6] support its operational and information-theoretic ingredients; the frontier is the project result.
 
@@ -382,6 +388,7 @@ M12–M21 build the profile-averaging, advice, and encoding ingredients. M22–M
 [W4]: https://jhwatrous.github.io/TQI.4.pdf
 [W5]: https://jhwatrous.github.io/TQI.5.pdf
 [W6]: https://jhwatrous.github.io/TQI.6.pdf
+[W7]: https://jhwatrous.github.io/TQI.7.pdf
 
 [M01]: #m01-states-labels-and-tensor-factors
 [M02]: #m02-channels-and-their-representations
